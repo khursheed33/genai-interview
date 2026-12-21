@@ -1,0 +1,27 @@
+[
+  {
+    "status": "ok",
+    "answer": "VPN is required for remote access. Contact [EMAIL] for help.",
+    "audit": [
+      {
+        "direction": "input",
+        "reason": "OK"
+      },
+      {
+        "direction": "output",
+        "reason": "PII_EMAIL"
+      }
+    ],
+    "policy_version": "guard-v1"
+  },
+  {
+    "status": "refused",
+    "reason": "DISALLOWED",
+    "audit": [
+      {
+        "direction": "input",
+        "reason": "DISALLOWED"
+      }
+    ]
+  }
+]

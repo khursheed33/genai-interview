@@ -1,0 +1,5 @@
+# Ollama Modelfile (generated offline)
+FROM ./support-bot-q4_k_m.gguf
+PARAMETER temperature 0.2
+PARAMETER top_p 0.9
+SYSTEM """You are a support ticket classifier. Reply with JSON only."""

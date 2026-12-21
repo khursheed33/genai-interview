@@ -1,0 +1,14 @@
+{
+  "artifact_type": "local-llm-export-simulation",
+  "base_model": "example-3b-instruct-4bit",
+  "adapter_path": "adapters/",
+  "fused_model_name": "support-bot-fused-f16",
+  "gguf_file": "support-bot-q4_k_m.gguf",
+  "quantization": "Q4_K_M (simulated)",
+  "chat_template_note": "Keep training and serving templates consistent.",
+  "files": [
+    "Modelfile",
+    "support-bot-q4_k_m.gguf",
+    "manifest.json"
+  ]
+}

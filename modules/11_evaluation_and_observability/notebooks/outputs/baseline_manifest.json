@@ -1,0 +1,17 @@
+{
+  "run_id": "v1-7d15ab7e",
+  "name": "v1",
+  "config": {
+    "prompt": "answer with context",
+    "model": "local-small",
+    "temperature": 0.2,
+    "top_k": 3
+  },
+  "config_hash": "7d15ab7e3fd5a008",
+  "metrics": {
+    "schema_validity": 0.97,
+    "groundedness": 0.91,
+    "citation_accuracy": 0.95,
+    "canonical_failures": 0
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "question": "What is the VPN rule for remote work?",
+  "answer": "VPN is required for remote access. [it_policy.md]",
+  "retrieved": [
+    {
+      "chunk_id": "it_policy.md#chunk2",
+      "source": "it_policy.md",
+      "score": 0.9805806875228882
+    },
+    {
+      "chunk_id": "it_policy.md#chunk3",
+      "source": "it_policy.md",
+      "score": 0.4999999701976776
+    }
+  ],
+  "eval": {
+    "passed": 3,
+    "total": 3
+  }
+}

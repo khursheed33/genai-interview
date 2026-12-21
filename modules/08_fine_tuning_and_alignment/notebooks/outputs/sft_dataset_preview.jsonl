@@ -1,0 +1,3 @@
+{"messages": [{"role": "system", "content": "Classify support tickets."}, {"role": "user", "content": "The app crashes on login."}, {"role": "assistant", "content": "{\"category\":\"bug\"}"}]}
+{"messages": [{"role": "system", "content": "Classify support tickets."}, {"role": "user", "content": "I need an invoice for March."}, {"role": "assistant", "content": "{\"category\":\"billing\"}"}]}
+{"messages": [{"role": "system", "content": "Classify support tickets."}, {"role": "user", "content": "My card was charged twice."}, {"role": "assistant", "content": "{\"category\":\"billing\"}"}]}
